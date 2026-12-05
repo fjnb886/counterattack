@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">反击一键隐藏</string>
+    <string name="denied_title">未给予root权限</string>
+    <string name="denied_exit">退出</string>
+    <string name="install_button">一键安装全部模块</string>
+    <string name="installing">正在安装…</string>
+    <string name="install_success">安装成功，请手动重启</string>
+    <string name="install_failed">安装失败</string>
+</resources>
